@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes neonPulse {
+    0% { 
+       
+        box-shadow: inset 0 0 50px #00ff00, 0 0 50px #00ff00; 
+    }
+    50% { 
+      
+        box-shadow: inset 0 0 75px #FFCC00, 0 0 75px #FFCC00; 
+    }
+    100% { 
+        
+        box-shadow: inset 0 0 30px #00ff00, 0 0 300px #00ff00; 
+    }
+}
+.logo-border {
+    border:none;  
+    animation: neonPulse 2s infinite alternate;
+    border-radius: 50%;
+    box-shadow: inset 35px 35 35px #00ff00, 0 0 300px #00ff00; 
+}
+
+/* .neon-border{
+    
+    animation: neonPulse 2s infinite alternate;
+    border-radius: 50%;
+    box-shadow: inset 0 0 35px #00ff00, 0 0 30px #00ff00; 
+} */
+main{
+    background-color: black;
+}
+ul li:hover{
+    background-color: #ffdb492c!important;
+    
+}
+.bg-gold{
+    background-color: #FFCC00;
+}
+
+.filter-container{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 10%, rgba(0, 0, 0, 1) 90%);
+    pointer-events: none; /* Ensures it's just an overlay, no interaction */
+    z-index: 1;
+}
+
+.neon-pulse{
+    border: 2px  green;
+    animation: neonPulse 2s infinite alternate;
+   
+    box-shadow: inset 0 0 15px #00ff00, 0 0 20px #00ff00; 
+}
+
+@keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+  
+  .animate-blob {
+    animation: blob 7s infinite;
+  }
+  
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+  #main-container{
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+  html {
+    scroll-behavior: smooth;
+  }

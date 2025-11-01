@@ -1,0 +1,34 @@
+{
+    "contractAddress":"0x73Cd5C7Ef91DA1B6537709cf0ac63BbB65713606",
+    "symbol":"PTC",
+    "totalSupply":1000000000,
+    "initialPrice":3000,
+    "regularSalePrice":6000,
+    "whitelist_capacity":2500,
+    "minStakingAmount":1000,
+    "stakingRewardRate":5,
+    "minUnstakingPeriod":604800,
+    "stakingRewardFrequency":604800,
+    "stepDuration":172800,
+    "referralTokenReward":500,
+    "minTokensToBuy":1000,
+    "whiteListDiscount":5,
+    "preSaleTokens":100000000,
+    "publicSaleTokens":200000000,
+    "teamTokens":100000000,
+    "stakingRewardTokens":250000000,
+    "ecoSystemGrowthTokens":100000000,
+    "liquidityPoolTokens":100000000,
+    "partnerShipsTokens":50000000,
+    "reserveFundTokens":100000000,
+    "preSaleStepsInfo": [
+  { "startTime": 1756684800, "endTime": 1756857599, "price": "3000" },
+  { "startTime": 1756857600, "endTime": 1757030399, "price": "3500" },
+  { "startTime": 1757030400, "endTime": 1757203199, "price": "4000" },
+  { "startTime": 1757203200, "endTime": 1757375999, "price": "4500" },
+  { "startTime": 1757376000, "endTime": 1757548799, "price": "5000" },
+  { "startTime": 1757548800, "endTime": 1757721599, "price": "5500" },
+  { "startTime": 1757721600, "endTime": 1757894399, "price": "6000" }
+]
+
+}
